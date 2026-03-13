@@ -1,0 +1,20 @@
+{
+  "name": "binscatter-explorer",
+  "version": "1.0.0",
+  "description": "Automated binscatter/binsreg exploration with 3-agent system: two parallel explorers and one synthesizer for comprehensive data relationship discovery",
+  "author": {
+    "name": "Kevin Pyun",
+    "email": "kisik.pyun@tamu.edu"
+  },
+  "license": "MIT",
+  "keywords": [
+    "binscatter",
+    "binsreg",
+    "data-exploration",
+    "nonparametric",
+    "visualization",
+    "empirical-research",
+    "strategy",
+    "econometrics"
+  ]
+}
